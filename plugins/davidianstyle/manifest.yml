@@ -1,0 +1,45 @@
+###
+# * Plugin Details
+###
+
+PLUGIN:
+  name: 'davidianstyle'
+  author: 'davidianstyle'
+  desc: "davidianstyle's Stained Glass template and customized PSD variants of the built-in templates."
+  license: 'MPL-2.0'
+  requires: '^1.13.0'
+  version: '1.0.0'
+
+###
+# * Templates
+# Place the PSDs in plugins/davidianstyle/templates/ (git-ignored).
+#
+# Ported from the pre-1.13 fork, where proxyshop/templates.py pointed the
+# built-in classes at these "-davidianstyle" PSD files. Not ported because
+# upstream removed or replaced the classes they relied on:
+#   - womensday-davidianstyle.psd (WomensDayTemplate was renamed to
+#     Borderless and rebuilt on the vector borderless-vector.psd)
+#   - basic-unstable-davidianstyle.psd (upstream no longer lists
+#     BasicLandUnstableTemplate in its manifest)
+###
+
+normal-extended-davidianstyle.psd:
+  name: 'davidianstyle Extended'
+  desc: "davidianstyle's variant of normal-extended.psd."
+  templates: { davidianstyle Extended: DavidianstyleExtendedTemplate }
+
+normal-fullart-davidianstyle.psd:
+  name: 'davidianstyle Fullart'
+  desc: "davidianstyle's variant of the fullart treatment."
+  templates: { davidianstyle Fullart: DavidianstyleFullartTemplate }
+
+znrexp-davidianstyle.psd:
+  name: 'davidianstyle Expedition'
+  desc: "davidianstyle's variant of znrexp.psd."
+  templates: { davidianstyle Expedition: DavidianstyleExpeditionTemplate }
+
+stainedglass.psd:
+  name: 'Stained Glass'
+  id: '1qczwwMJJHTOf-9pR3ymhlkKERY_47HH6'
+  desc: 'Stained Glass showcase frame introduced in Dominaria United. Supports 3, 4 and 5 color pinlines.'
+  templates: { Stained Glass: StainedGlassTemplate }
