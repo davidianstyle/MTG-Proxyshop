@@ -33,7 +33,7 @@ MANIFEST
 #  Usually these files are written by a python script from a template
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
-*.spec
+#*.spec
 
 # Installer logs
 pip-log.txt
@@ -117,9 +117,7 @@ celerybeat.pid
 # Environments
 .env
 .venv
-env/
 venv/
-ENV/
 env.bak/
 venv.bak/
 # Spyder project settings
@@ -156,14 +154,50 @@ cython_debug/
 # VSCode
 .vscode/
 
-# Specific to this project
+# SPECIFIC TO THIS PROJECT
+# Art input folder
 /art*
+# Render output folder
 /out*
+# Temporary logging directory
+/logs
+# For personal testing
+/testing.py
+# User defined data
+/src/data/user.yml
+# User specific version tracker
+/src/data/versions.yml
+# User defined environment
+/src/data/env.yml
+# Generated new release
+/release
+# Environmental variables
+/src/__private__.py
+# All plugins that aren't MrTeferi or SilvanMTG
+/plugins/*
+!/plugins/Investigamer
+!/plugins/SilvanMTG
+!/plugins/davidianstyle
+/plugins/*/config_ini
+# PSD templates directories
+/templates/*
+!/templates/tools
+/plugins/*/templates/*
+# User generated config files
+/config.ini
+/src/data/config_ini
+# User generated plugin config files
+/plugins/*/configs/*.ini
+# Test generated symbol images
+/src/tests/symbols/**/*[.png, .jpg, .jpeg, .tif, .tga, .webp, .psd]
+# Ignore symbols -- downloaded from mtg-vectors repository
+/src/img/symbols
+/src/data/hexproof
+# Allow the internal build tools
+!src/data/build/
+# davidianstyle additions
 /tmp
-/templates
 test.py
 tester.py
 /proxyshop/datas/
 /proxyshop/version_tracker.json
-/release
-/proxyshop/env.json
